@@ -12,7 +12,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 1007
+  number: 1008
   # r-distutils is not available on win
   skip: true  # [win]
   rpaths:
